@@ -643,7 +643,7 @@ body a { color: inherit; }
 }
 .library-topline p { max-width: 620px; margin: 0; color: var(--clear-muted); }
 .library-count { color: var(--revo-blue-deep); white-space: nowrap; }
-/* Article library: rest/hover line-chips (pattern of the Five Vectors chips) */
+/* Article library: rest/hover line-chips */
 .library-grid { display: flex; flex-direction: column; gap: 14px; }
 .line-chip {
     position: relative;
