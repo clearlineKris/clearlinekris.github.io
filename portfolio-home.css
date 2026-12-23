@@ -829,7 +829,7 @@ button,input,select,textarea { font: inherit; }
 }
 
 
-/* Distinct entrypoint for the restored Five Engines, without confusing the Vectors. */
+/* Secondary path styling for operational systems. */
 .work-secondary-path {
   margin: 20px 0 0;
   padding: 18px 22px;
